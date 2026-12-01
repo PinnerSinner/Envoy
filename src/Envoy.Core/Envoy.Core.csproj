@@ -5,8 +5,8 @@
     <WarningsAsErrors>$(WarningsAsErrors);nullable</WarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Anthropic" Version="12.55.0" />
-    <PackageReference Include="AWSSDK.Translate" Version="4.0.101.1" />
+    <PackageReference Include="Anthropic" Version="13.16.0" />
+    <PackageReference Include="AWSSDK.Translate" Version="4.1.0.3" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Phrases\phrases.json" LogicalName="Envoy.Core.Phrases.phrases.json" />

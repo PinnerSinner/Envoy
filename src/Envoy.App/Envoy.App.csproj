@@ -48,7 +48,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="11.0.0" />
     <!-- Installer and updates (spec 06). Pinned to the same version as `vpk` in .config/dotnet-tools.json and the
          typecheck project; tools/release/check_velopack_pin.sh fails CI when the three disagree. -->
     <PackageReference Include="Velopack" Version="1.2.161" />
